@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/victorkierspel/hub-de-leitura-teste-ui/issues"
   },
-  "homepage": "https://github.com/victorkierspel/hub-de-leitura-teste-ui#readme"
+  "homepage": "https://github.com/victorkierspel/hub-de-leitura-teste-ui#readme",
+  "dependencies": {
+    "@faker-js/faker": "^10.5.0"
+  }
 }
