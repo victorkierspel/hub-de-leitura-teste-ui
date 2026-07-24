@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "npx cypress run --browser chrome", 
+    "cy:report": "npx cypress run --record --key f322ad2e-ecef-4467-b0d8-9bb9f2da8bec"
   },
   "repository": {
     "type": "git",
