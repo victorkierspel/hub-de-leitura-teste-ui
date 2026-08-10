@@ -59,7 +59,7 @@ describe("Funcionalidade: Cadastro", () => {
 
   })
 
-  it.only('Deve validar mensagem de erro ao cadastrar sem preencher o nome', () => {
+  it('Deve validar mensagem de erro ao cadastrar sem preencher o nome', () => {
     CadastroPage.preencherCadastro('', 'victor@teste.com', '1140568826', 'senha123', 'senha123')
     cy.get(':nth-child(1) > .invalid-feedback').should ('contain', 'Nome deve ter pelo menos 2 caracteres')
 
